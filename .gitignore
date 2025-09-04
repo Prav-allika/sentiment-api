@@ -1,24 +1,40 @@
-# Python cache
+# -------------------------
+# Python
+# -------------------------
 __pycache__/
 *.py[cod]
+*.so
+*.egg-info/
+*.egg
+.Python
 
+# -------------------------
 # Virtual environments
+# -------------------------
 .venv/
 venv/
 env/
-*.egg-info/
 
+# -------------------------
 # OS files
+# -------------------------
 .DS_Store
+Thumbs.db
 
+# -------------------------
 # Logs
+# -------------------------
 logs/
 *.log
 
+# -------------------------
 # Jupyter
+# -------------------------
 .ipynb_checkpoints/
 
-# Model/data artifacts
+# -------------------------
+# ML / Data Artifacts
+# -------------------------
 artifacts/
 models/
 checkpoints/
@@ -29,10 +45,17 @@ checkpoints/
 *.pt
 *.onnx
 
+# -------------------------
 # Datasets
-data/
+# -------------------------
+data/*
 datasets/
 
-# IDE
+# Allow placeholder README inside data/
+!data/README.md
+
+# -------------------------
+# IDE / Editor
+# -------------------------
 .vscode/
 .idea/
