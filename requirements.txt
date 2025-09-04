@@ -1,0 +1,23 @@
+# Core API
+fastapi
+uvicorn
+
+# ML / DL
+tensorflow
+keras
+scikit-learn
+numpy
+pandas
+
+# Preprocessing
+nltk
+beautifulsoup4
+regex
+
+# Model saving/loading
+joblib
+h5py
+
+# Optional but often useful
+python-multipart   # if you later add file upload
+requests           # if your service calls external APIs
