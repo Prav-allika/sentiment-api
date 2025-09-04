@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS files
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model/data artifacts
+artifacts/
+models/
+checkpoints/
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.pt
+*.onnx
+
+# Datasets
+data/
+datasets/
+
+# IDE
+.vscode/
+.idea/
